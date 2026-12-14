@@ -1,0 +1,91 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="868" viewBox="0 0 900 868" stroke-linejoin="round" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>图2-3b-领域模型中的商品、分类与分仓库存</title>
+  <rect width="900" height="868" fill="white" />
+  <rect x="8" y="5" width="234" height="106" rx="0" stroke="black" fill="white" stroke-width="2" />
+  <polyline points="8,47 242,47" stroke="black" fill="none" stroke-width="2" />
+  <text x="125" y="32.46" text-anchor="middle" font-size="19" font-weight="700">Purchase 采购单</text>
+  <text x="20" y="72.12" text-anchor="start" font-size="18" font-weight="400">buyNum</text>
+  <text x="20" y="98.12" text-anchor="start" font-size="18" font-weight="400">factBuyNum</text>
+  <rect x="333" y="5" width="234" height="106" rx="0" stroke="black" fill="white" stroke-width="2" />
+  <polyline points="333,47 567,47" stroke="black" fill="none" stroke-width="2" />
+  <text x="450" y="32.46" text-anchor="middle" font-size="19" font-weight="700">InStore 入库单</text>
+  <text x="345" y="72.12" text-anchor="start" font-size="18" font-weight="400">quantity</text>
+  <text x="345" y="98.12" text-anchor="start" font-size="18" font-weight="400">isIn</text>
+  <rect x="658" y="5" width="234" height="106" rx="0" stroke="black" fill="white" stroke-width="2" />
+  <polyline points="658,47 892,47" stroke="black" fill="none" stroke-width="2" />
+  <text x="775" y="32.46" text-anchor="middle" font-size="19" font-weight="700">OutStore 出库单</text>
+  <text x="670" y="72.12" text-anchor="start" font-size="18" font-weight="400">quantity</text>
+  <text x="670" y="98.12" text-anchor="start" font-size="18" font-weight="400">isOut</text>
+  <rect x="333" y="296" width="234" height="210" rx="0" stroke="black" fill="white" stroke-width="2" />
+  <polyline points="333,338 567,338" stroke="black" fill="none" stroke-width="2" />
+  <text x="450" y="323.46" text-anchor="middle" font-size="19" font-weight="700">Product 商品</text>
+  <text x="345" y="363.12" text-anchor="start" font-size="18" font-weight="400">productNum</text>
+  <text x="345" y="389.12" text-anchor="start" font-size="18" font-weight="400">productName</text>
+  <text x="345" y="415.12" text-anchor="start" font-size="18" font-weight="400">inPrice</text>
+  <text x="345" y="441.12" text-anchor="start" font-size="18" font-weight="400">salePrice</text>
+  <text x="345" y="467.12" text-anchor="start" font-size="18" font-weight="400">stock</text>
+  <text x="345" y="493.12" text-anchor="start" font-size="18" font-weight="400">upDownState</text>
+  <polyline points="125,111 125,204 370,204 370,296" stroke="black" fill="none" stroke-width="2" />
+  <text x="148" y="133.44" text-anchor="middle" font-size="16" font-weight="400">0..*</text>
+  <text x="347" y="284.44" text-anchor="middle" font-size="16" font-weight="400">1</text>
+  <polyline points="775,111 775,204 530,204 530,296" stroke="black" fill="none" stroke-width="2" />
+  <text x="798" y="133.44" text-anchor="middle" font-size="16" font-weight="400">0..*</text>
+  <text x="553" y="284.44" text-anchor="middle" font-size="16" font-weight="400">1</text>
+  <polyline points="450,111 450,296" stroke="black" fill="none" stroke-width="2" />
+  <text x="472" y="133.44" text-anchor="middle" font-size="16" font-weight="400">0..*</text>
+  <text x="472" y="284.44" text-anchor="middle" font-size="16" font-weight="400">1</text>
+  <rect x="8" y="342" width="234" height="106" rx="0" stroke="black" fill="white" stroke-width="2" />
+  <polyline points="8,384 242,384" stroke="black" fill="none" stroke-width="2" />
+  <text x="125" y="369.46" text-anchor="middle" font-size="19" font-weight="700">ProductType 分类</text>
+  <text x="20" y="409.12" text-anchor="start" font-size="18" font-weight="400">typeCode</text>
+  <text x="20" y="435.12" text-anchor="start" font-size="18" font-weight="400">typeName</text>
+  <polyline points="242,395 333,395" stroke="black" fill="none" stroke-width="2" />
+  <text x="263" y="383.44" text-anchor="middle" font-size="16" font-weight="400">1</text>
+  <text x="312" y="383.44" text-anchor="middle" font-size="16" font-weight="400">0..*</text>
+  <polyline points="45,448 45,548 180,548 180,448" stroke="black" fill="none" stroke-width="2" />
+  <text x="71" y="474.78" text-anchor="middle" font-size="17" font-weight="400">0..1</text>
+  <text x="207" y="474.78" text-anchor="middle" font-size="17" font-weight="400">0..*</text>
+  <text x="78" y="517.12" text-anchor="middle" font-size="18" font-weight="400">上级</text>
+  <text x="211" y="517.12" text-anchor="middle" font-size="18" font-weight="400">下级</text>
+  <rect x="658" y="342" width="234" height="106" rx="0" stroke="black" fill="white" stroke-width="2" />
+  <polyline points="658,384 892,384" stroke="black" fill="none" stroke-width="2" />
+  <text x="775" y="369.46" text-anchor="middle" font-size="19" font-weight="700">Supply 供应商</text>
+  <text x="670" y="409.12" text-anchor="start" font-size="18" font-weight="400">supplyName</text>
+  <text x="670" y="435.12" text-anchor="start" font-size="18" font-weight="400">contact</text>
+  <polyline points="567,395 658,395" stroke="black" fill="none" stroke-width="2" />
+  <text x="588" y="383.44" text-anchor="middle" font-size="16" font-weight="400">0..*</text>
+  <text x="637" y="383.44" text-anchor="middle" font-size="16" font-weight="400">0..*</text>
+  <rect x="8" y="749" width="234" height="106" rx="0" stroke="black" fill="white" stroke-width="2" />
+  <polyline points="8,791 242,791" stroke="black" fill="none" stroke-width="2" />
+  <text x="125" y="776.46" text-anchor="middle" font-size="19" font-weight="700">Brand 品牌</text>
+  <text x="20" y="816.12" text-anchor="start" font-size="18" font-weight="400">brandName</text>
+  <text x="20" y="842.12" text-anchor="start" font-size="18" font-weight="400">brandDesc</text>
+  <rect x="333" y="749" width="234" height="106" rx="0" stroke="black" fill="white" stroke-width="2" />
+  <polyline points="333,791 567,791" stroke="black" fill="none" stroke-width="2" />
+  <text x="450" y="776.46" text-anchor="middle" font-size="19" font-weight="700">Unit 单位</text>
+  <text x="345" y="816.12" text-anchor="start" font-size="18" font-weight="400">unitName</text>
+  <text x="345" y="842.12" text-anchor="start" font-size="18" font-weight="400">unitDesc</text>
+  <rect x="658" y="749" width="234" height="106" rx="0" stroke="black" fill="white" stroke-width="2" />
+  <polyline points="658,791 892,791" stroke="black" fill="none" stroke-width="2" />
+  <text x="775" y="776.46" text-anchor="middle" font-size="19" font-weight="700">Place 产地</text>
+  <text x="670" y="816.12" text-anchor="start" font-size="18" font-weight="400">placeName</text>
+  <text x="670" y="842.12" text-anchor="start" font-size="18" font-weight="400">placeNum</text>
+  <polyline points="366,506 366,679 125,679 125,749" stroke="black" fill="none" stroke-width="2" />
+  <text x="343" y="528.44" text-anchor="middle" font-size="16" font-weight="400">0..*</text>
+  <text x="148" y="737.44" text-anchor="middle" font-size="16" font-weight="400">1</text>
+  <polyline points="534,506 534,679 775,679 775,749" stroke="black" fill="none" stroke-width="2" />
+  <text x="557" y="528.44" text-anchor="middle" font-size="16" font-weight="400">0..*</text>
+  <text x="798" y="737.44" text-anchor="middle" font-size="16" font-weight="400">1</text>
+  <polyline points="450,506 450,749" stroke="black" fill="none" stroke-width="2" />
+  <text x="472" y="528.44" text-anchor="middle" font-size="16" font-weight="400">0..*</text>
+  <text x="472" y="737.44" text-anchor="middle" font-size="16" font-weight="400">1</text>
+  <rect x="673" y="533" width="204" height="106" rx="0" stroke="black" fill="white" stroke-width="2" />
+  <polyline points="673,575 877,575" stroke="black" fill="none" stroke-width="2" />
+  <text x="775" y="560.46" text-anchor="middle" font-size="19" font-weight="700">Store 仓库</text>
+  <text x="685" y="600.12" text-anchor="start" font-size="18" font-weight="400">storeName</text>
+  <text x="685" y="626.12" text-anchor="start" font-size="18" font-weight="400">storeNum</text>
+  <polyline points="567,470 618,470 618,586 673,586" stroke="black" fill="none" stroke-width="2" />
+  <text x="592" y="458.78" text-anchor="middle" font-size="17" font-weight="400">0..*</text>
+  <text x="652" y="573.78" text-anchor="middle" font-size="17" font-weight="400">1</text>
+</svg>
