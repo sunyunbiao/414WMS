@@ -1,0 +1,100 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="982" viewBox="0 0 900 982" stroke-linejoin="round" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>图2-2a-用户登录、权限管理与仓库管理用例</title>
+  <rect width="900" height="982" fill="white" />
+  <ellipse cx="70.0" cy="17.0" rx="10.0" ry="10.0" fill="white" stroke="black" stroke-width="2" />
+  <polyline points="70,27 70,58" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="50,39 90,39" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="54,79 70,58 86,79" stroke="black" fill="none" stroke-width="2" />
+  <text x="70" y="106.46" text-anchor="middle" font-size="19" font-weight="400">系统管理员</text>
+  <polyline points="70,122 70,154" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="260.0" cy="17.0" rx="10.0" ry="10.0" fill="white" stroke="black" stroke-width="2" />
+  <polyline points="260,27 260,58" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="240,39 280,39" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="244,79 260,58 276,79" stroke="black" fill="none" stroke-width="2" />
+  <text x="260" y="106.46" text-anchor="middle" font-size="19" font-weight="400">商品管理员</text>
+  <polyline points="260,122 260,154" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="450.0" cy="17.0" rx="10.0" ry="10.0" fill="white" stroke="black" stroke-width="2" />
+  <polyline points="450,27 450,58" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="430,39 470,39" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="434,79 450,58 466,79" stroke="black" fill="none" stroke-width="2" />
+  <text x="450" y="106.46" text-anchor="middle" font-size="19" font-weight="400">采购管理员</text>
+  <polyline points="450,122 450,154" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="640.0" cy="17.0" rx="10.0" ry="10.0" fill="white" stroke="black" stroke-width="2" />
+  <polyline points="640,27 640,58" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="620,39 660,39" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="624,79 640,58 656,79" stroke="black" fill="none" stroke-width="2" />
+  <text x="640" y="106.46" text-anchor="middle" font-size="19" font-weight="400">入库管理员</text>
+  <polyline points="640,122 640,154" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="830.0" cy="17.0" rx="10.0" ry="10.0" fill="white" stroke="black" stroke-width="2" />
+  <polyline points="830,27 830,58" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="810,39 850,39" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="814,79 830,58 846,79" stroke="black" fill="none" stroke-width="2" />
+  <text x="830" y="106.46" text-anchor="middle" font-size="19" font-weight="400">出库管理员</text>
+  <polyline points="830,122 830,154" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="70,154 830,154" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="70,154 70,193" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="60,192 80,192 70,212" fill="white" stroke="black" stroke-width="2" />
+  <ellipse cx="70.0" cy="235.0" rx="10.0" ry="10.0" fill="white" stroke="black" stroke-width="2" />
+  <polyline points="70,245 70,276" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="50,257 90,257" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="54,297 70,276 86,297" stroke="black" fill="none" stroke-width="2" />
+  <text x="70" y="324.46" text-anchor="middle" font-size="19" font-weight="400">管理员</text>
+  <rect x="140" y="183" width="620" height="795" rx="0" stroke="black" fill="white" stroke-width="2" />
+  <text x="450" y="218.48" text-anchor="middle" font-size="22" font-weight="700">仓库管理系统</text>
+  <polyline points="105,257 315,257" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="450.0" cy="257.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="450" y="263.46" text-anchor="middle" font-size="19" font-weight="400">UC01 用户登录</text>
+  <ellipse cx="55.0" cy="546.0" rx="10.0" ry="10.0" fill="white" stroke="black" stroke-width="2" />
+  <polyline points="55,556 55,587" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="35,568 75,568" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="39,608 55,587 71,608" stroke="black" fill="none" stroke-width="2" />
+  <text x="55" y="635.46" text-anchor="middle" font-size="19" font-weight="400">系统管理员</text>
+  <polyline points="90,568 103,568 167,363" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="302.0" cy="363.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="302" y="369.46" text-anchor="middle" font-size="19" font-weight="400">UC02 添加用户</text>
+  <polyline points="90,568 103,568 167,441" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="302.0" cy="441.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="302" y="447.46" text-anchor="middle" font-size="19" font-weight="400">UC03 修改用户信息</text>
+  <polyline points="90,568 103,568 167,519" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="302.0" cy="519.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="302" y="525.46" text-anchor="middle" font-size="19" font-weight="400">UC04 删除用户</text>
+  <polyline points="90,568 103,568 167,597" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="302.0" cy="597.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="302" y="603.46" text-anchor="middle" font-size="19" font-weight="400">UC05 查询/导出用户</text>
+  <polyline points="90,568 103,568 167,675" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="302.0" cy="675.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="302" y="681.46" text-anchor="middle" font-size="19" font-weight="400">UC06 启用/禁用账户</text>
+  <polyline points="90,568 103,568 167,753" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="302.0" cy="753.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="302" y="759.46" text-anchor="middle" font-size="19" font-weight="400">UC07 分配/更改用户角色</text>
+  <ellipse cx="845.0" cy="546.0" rx="10.0" ry="10.0" fill="white" stroke="black" stroke-width="2" />
+  <polyline points="845,556 845,587" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="825,568 865,568" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="829,608 845,587 861,608" stroke="black" fill="none" stroke-width="2" />
+  <text x="845" y="635.46" text-anchor="middle" font-size="19" font-weight="400">系统管理员</text>
+  <polyline points="810,568 797,568 733,363" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="598.0" cy="363.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="598" y="369.46" text-anchor="middle" font-size="19" font-weight="400">UC08 添加角色</text>
+  <polyline points="810,568 797,568 733,441" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="598.0" cy="441.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="598" y="447.46" text-anchor="middle" font-size="19" font-weight="400">UC09 修改角色信息</text>
+  <polyline points="810,568 797,568 733,519" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="598.0" cy="519.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="598" y="525.46" text-anchor="middle" font-size="19" font-weight="400">UC10 删除角色</text>
+  <polyline points="810,568 797,568 733,597" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="598.0" cy="597.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="598" y="603.46" text-anchor="middle" font-size="19" font-weight="400">UC11 查询角色</text>
+  <polyline points="810,568 797,568 733,675" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="598.0" cy="675.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="598" y="681.46" text-anchor="middle" font-size="19" font-weight="400">UC12 启用/禁用角色</text>
+  <polyline points="810,568 797,568 733,753" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="598.0" cy="753.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="598" y="759.46" text-anchor="middle" font-size="19" font-weight="400">UC13 分配/更改角色权限</text>
+  <polyline points="103,568 167,911" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="302.0" cy="911.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="302" y="917.46" text-anchor="middle" font-size="19" font-weight="400">UC30 仓库管理</text>
+  <polyline points="797,568 733,911" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="598.0" cy="911.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="598" y="917.46" text-anchor="middle" font-size="19" font-weight="400">UC28 统计查询</text>
+</svg>

@@ -1,0 +1,104 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1030" viewBox="0 0 900 1030" stroke-linejoin="round" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>图2-1a-采购与直接入库活动图</title>
+  <rect width="900" height="1030" fill="white" />
+  <rect x="3" y="3" width="894" height="1024" rx="0" stroke="black" fill="white" stroke-width="2" />
+  <polyline points="3,54 897,54" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="213,3 213,1027" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="437,3 437,1027" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="674,3 674,1027" stroke="black" fill="none" stroke-width="2" />
+  <text x="108.0" y="36.14" text-anchor="middle" font-size="21" font-weight="700">采购管理员</text>
+  <text x="325.0" y="36.14" text-anchor="middle" font-size="21" font-weight="700">系统管理员</text>
+  <text x="555.5" y="36.14" text-anchor="middle" font-size="21" font-weight="700">仓库管理系统</text>
+  <text x="785.5" y="36.14" text-anchor="middle" font-size="21" font-weight="700">入库管理员</text>
+  <polygon points="19,70 193,70 193,111 19,111 35,90" fill="white" stroke="black" stroke-width="2" />
+  <text x="112" y="96.12" text-anchor="middle" font-size="18" font-weight="400">采购需求</text>
+  <polyline points="106,111 106,132" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="101.107,121.043 110.893,121.043 106,132" fill="black" stroke="black" stroke-width="0" />
+  <polygon points="697,70 871,70 871,111 697,111 713,90" fill="white" stroke="black" stroke-width="2" />
+  <text x="790" y="96.12" text-anchor="middle" font-size="18" font-weight="400">直接到货</text>
+  <polyline points="784,111 784,132" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="779.107,121.043 788.893,121.043 784,132" fill="black" stroke="black" stroke-width="0" />
+  <rect x="12.0" y="132" width="188.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="106" y="163.46" text-anchor="middle" font-size="19" font-weight="400">编制并提交采购单</text>
+  <polyline points="200,157 234,157" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="223.043,161.893 223.043,152.107 234,157" fill="black" stroke="black" stroke-width="0" />
+  <rect x="234.0" y="132" width="182.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="325" y="163.46" text-anchor="middle" font-size="19" font-weight="400">审核采购单</text>
+  <polyline points="325,182 325,223" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="320.107,212.043 329.893,212.043 325,223" fill="black" stroke="black" stroke-width="0" />
+  <polyline points="301,242 325,223 349,242 325,261 301,242" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="301,242 106,242 106,182" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="110.893,192.957 101.107,192.957 106,182" fill="black" stroke="black" stroke-width="0" />
+  <text x="159" y="228.12" text-anchor="middle" font-size="18" font-weight="400">[驳回]</text>
+  <polyline points="349,242 459,242" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="448.043,246.893 448.043,237.107 459,242" fill="black" stroke="black" stroke-width="0" />
+  <text x="396" y="229.12" text-anchor="middle" font-size="18" font-weight="400">[通过]</text>
+  <rect x="459.0" y="217" width="192.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="555" y="248.46" text-anchor="middle" font-size="19" font-weight="400">生成关联入库单</text>
+  <polyline points="651,242 760,242" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="749.043,246.893 749.043,237.107 760,242" fill="black" stroke="black" stroke-width="0" />
+  <rect x="694.0" y="132" width="180.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="784" y="163.46" text-anchor="middle" font-size="19" font-weight="400">直接收货建单</text>
+  <polyline points="784,182 784,223" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="779.107,212.043 788.893,212.043 784,223" fill="black" stroke="black" stroke-width="0" />
+  <polyline points="760,242 784,223 808,242 784,261 760,242" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="784,261 784,304" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="779.107,293.043 788.893,293.043 784,304" fill="black" stroke="black" stroke-width="0" />
+  <rect x="692.0" y="304" width="184.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="784" y="335.46" text-anchor="middle" font-size="19" font-weight="400">清点并核验质量</text>
+  <polyline points="784,354 784,394" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="779.107,383.043 788.893,383.043 784,394" fill="black" stroke="black" stroke-width="0" />
+  <rect x="694.0" y="394" width="180.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="784" y="414.12" text-anchor="middle" font-size="18" font-weight="400">录入或更正</text>
+  <text x="784" y="436.12" text-anchor="middle" font-size="18" font-weight="400">入库明细</text>
+  <polyline points="694,419 650,419" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="660.957,414.107 660.957,423.893 650,419" fill="black" stroke="black" stroke-width="0" />
+  <rect x="460.0" y="394" width="190.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="555" y="425.46" text-anchor="middle" font-size="19" font-weight="400">保存入库单</text>
+  <polyline points="555,444 555,525 688,525" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="677.043,529.893 677.043,520.107 688,525" fill="black" stroke="black" stroke-width="0" />
+  <rect x="688.0" y="500" width="192.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="784" y="531.46" text-anchor="middle" font-size="19" font-weight="400">复核入库单</text>
+  <polyline points="784,550 784,599" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="779.107,588.043 788.893,588.043 784,599" fill="black" stroke="black" stroke-width="0" />
+  <polyline points="760,618 784,599 808,618 784,637 760,618" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="808,618 885,618 885,419 874,419" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="884.957,414.107 884.957,423.893 874,419" fill="black" stroke="black" stroke-width="0" />
+  <text x="838" y="593.12" text-anchor="middle" font-size="18" font-weight="400">[驳回]</text>
+  <polyline points="784,637 784,685" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="779.107,674.043 788.893,674.043 784,685" fill="black" stroke="black" stroke-width="0" />
+  <text x="825" y="667.12" text-anchor="middle" font-size="18" font-weight="400">[通过]</text>
+  <rect x="694.0" y="685" width="180.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="784" y="716.46" text-anchor="middle" font-size="19" font-weight="400">确认入库</text>
+  <polyline points="694,710 651,710" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="661.957,705.107 661.957,714.893 651,710" fill="black" stroke="black" stroke-width="0" />
+  <rect x="459.0" y="685" width="192.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="555" y="705.12" text-anchor="middle" font-size="18" font-weight="400">增加库存并</text>
+  <text x="555" y="727.12" text-anchor="middle" font-size="18" font-weight="400">标记已入库</text>
+  <polyline points="555,735 555,780" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="550.107,769.043 559.893,769.043 555,780" fill="black" stroke="black" stroke-width="0" />
+  <polyline points="531,799 555,780 579,799 555,818 531,799" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="555,818 555,846" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="550.107,835.043 559.893,835.043 555,846" fill="black" stroke="black" stroke-width="0" />
+  <text x="492" y="838.12" text-anchor="middle" font-size="18" font-weight="400">[失败]</text>
+  <rect x="459.0" y="846" width="192.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="555" y="877.46" text-anchor="middle" font-size="19" font-weight="400">回滚并通知管理员</text>
+  <polyline points="459,871 416,871" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="426.957,866.107 426.957,875.893 416,871" fill="black" stroke="black" stroke-width="0" />
+  <rect x="234.0" y="846" width="182.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="325" y="877.46" text-anchor="middle" font-size="19" font-weight="400">接收异常通知</text>
+  <polyline points="325,896 325,944" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="320.107,933.043 329.893,933.043 325,944" fill="black" stroke="black" stroke-width="0" />
+  <ellipse cx="325.0" cy="960.0" rx="16.0" ry="16.0" fill="white" stroke="black" stroke-width="2" />
+  <ellipse cx="325.0" cy="960.0" rx="10.0" ry="10.0" fill="black" stroke="black" stroke-width="2" />
+  <polyline points="579,799 663,799 663,936 636,936" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="646.957,931.107 646.957,940.893 636,936" fill="black" stroke="black" stroke-width="0" />
+  <text x="615" y="786.12" text-anchor="middle" font-size="18" font-weight="400">[成功]</text>
+  <rect x="474.0" y="911" width="162.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="555" y="942.46" text-anchor="middle" font-size="19" font-weight="400">返回入库结果</text>
+  <polyline points="555,961 555,982" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="550.107,971.043 559.893,971.043 555,982" fill="black" stroke="black" stroke-width="0" />
+  <ellipse cx="555.0" cy="998.0" rx="16.0" ry="16.0" fill="white" stroke="black" stroke-width="2" />
+  <ellipse cx="555.0" cy="998.0" rx="10.0" ry="10.0" fill="black" stroke="black" stroke-width="2" />
+</svg>

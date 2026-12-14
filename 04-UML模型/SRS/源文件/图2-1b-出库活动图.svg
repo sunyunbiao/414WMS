@@ -1,0 +1,88 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1020" viewBox="0 0 900 1020" stroke-linejoin="round" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>图2-1b-出库活动图</title>
+  <rect width="900" height="1020" fill="white" />
+  <rect x="3" y="3" width="894" height="1014" rx="0" stroke="black" fill="white" stroke-width="2" />
+  <polyline points="3,54 897,54" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="360,3 360,1017" stroke="black" fill="none" stroke-width="2" />
+  <text x="181.5" y="36.14" text-anchor="middle" font-size="21" font-weight="700">出库管理员</text>
+  <text x="628.5" y="36.14" text-anchor="middle" font-size="21" font-weight="700">仓库管理系统</text>
+  <ellipse cx="147.0" cy="92.0" rx="10.0" ry="10.0" fill="black" stroke="black" stroke-width="2" />
+  <polyline points="147,102 147,133" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="142.107,122.043 151.893,122.043 147,133" fill="black" stroke="black" stroke-width="0" />
+  <rect x="33.0" y="133" width="228.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="147" y="164.46" text-anchor="middle" font-size="19" font-weight="400">登记销售或报废申请</text>
+  <polyline points="261,158 493,158" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="482.043,162.893 482.043,153.107 493,158" fill="black" stroke="black" stroke-width="0" />
+  <rect x="493.0" y="133" width="244.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="615" y="164.46" text-anchor="middle" font-size="19" font-weight="400">校验明细并保存出库单</text>
+  <polyline points="615,183 615,247 251,247" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="261.957,242.107 261.957,251.893 251,247" fill="black" stroke="black" stroke-width="0" />
+  <rect x="43.0" y="222" width="208.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="147" y="253.46" text-anchor="middle" font-size="19" font-weight="400">复核出库单</text>
+  <polyline points="147,272 147,321" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="142.107,310.043 151.893,310.043 147,321" fill="black" stroke="black" stroke-width="0" />
+  <polyline points="123,340 147,321 171,340 147,359 123,340" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="123,340 17,340 17,158 33,158" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="22.0429,162.893 22.0429,153.107 33,158" fill="black" stroke="black" stroke-width="0" />
+  <text x="67" y="325.12" text-anchor="middle" font-size="18" font-weight="400">[驳回]</text>
+  <polyline points="147,359 147,399" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="142.107,388.043 151.893,388.043 147,399" fill="black" stroke="black" stroke-width="0" />
+  <text x="189" y="385.12" text-anchor="middle" font-size="18" font-weight="400">[通过]</text>
+  <rect x="32.0" y="399" width="230.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="147" y="430.46" text-anchor="middle" font-size="19" font-weight="400">拣货并核对收货信息</text>
+  <polyline points="147,449 147,493" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="142.107,482.043 151.893,482.043 147,493" fill="black" stroke="black" stroke-width="0" />
+  <rect x="49.0" y="493" width="196.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="147" y="524.46" text-anchor="middle" font-size="19" font-weight="400">确认出库</text>
+  <polyline points="245,518 497,518" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="486.043,522.893 486.043,513.107 497,518" fill="black" stroke="black" stroke-width="0" />
+  <rect x="497.0" y="493" width="236.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="615" y="524.46" text-anchor="middle" font-size="19" font-weight="400">校验可用库存</text>
+  <polyline points="615,543 615,588" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="610.107,577.043 619.893,577.043 615,588" fill="black" stroke="black" stroke-width="0" />
+  <polyline points="591,607 615,588 639,607 615,626 591,607" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="591,607 147,607 147,665" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="142.107,654.043 151.893,654.043 147,665" fill="black" stroke="black" stroke-width="0" />
+  <text x="532" y="592.12" text-anchor="middle" font-size="18" font-weight="400">[不足]</text>
+  <rect x="29.5" y="665" width="235.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="147" y="696.46" text-anchor="middle" font-size="19" font-weight="400">接收库存不足提示</text>
+  <polyline points="147,715 147,750" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="142.107,739.043 151.893,739.043 147,750" fill="black" stroke="black" stroke-width="0" />
+  <ellipse cx="147.0" cy="766.0" rx="16.0" ry="16.0" fill="white" stroke="black" stroke-width="2" />
+  <ellipse cx="147.0" cy="766.0" rx="10.0" ry="10.0" fill="black" stroke="black" stroke-width="2" />
+  <polyline points="615,626 615,665" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="610.107,654.043 619.893,654.043 615,665" fill="black" stroke="black" stroke-width="0" />
+  <text x="654" y="651.12" text-anchor="middle" font-size="18" font-weight="400">[充足]</text>
+  <rect x="487.0" y="665" width="256.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="615" y="696.46" text-anchor="middle" font-size="19" font-weight="400">扣减库存并标记已出库</text>
+  <polyline points="615,715 615,764" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="610.107,753.043 619.893,753.043 615,764" fill="black" stroke="black" stroke-width="0" />
+  <polyline points="591,783 615,764 639,783 615,802 591,783" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="639,783 766,783 766,842" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="761.107,831.043 770.893,831.043 766,842" fill="black" stroke="black" stroke-width="0" />
+  <text x="707" y="771.12" text-anchor="middle" font-size="18" font-weight="400">[失败]</text>
+  <rect x="660.5" y="842" width="211.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="766" y="873.46" text-anchor="middle" font-size="19" font-weight="400">回滚并提示异常</text>
+  <polyline points="766,892 766,953" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="761.107,942.043 770.893,942.043 766,953" fill="black" stroke="black" stroke-width="0" />
+  <ellipse cx="766.0" cy="969.0" rx="16.0" ry="16.0" fill="white" stroke="black" stroke-width="2" />
+  <ellipse cx="766.0" cy="969.0" rx="10.0" ry="10.0" fill="black" stroke="black" stroke-width="2" />
+  <polyline points="591,783 492,783 492,842" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="487.107,831.043 496.893,831.043 492,842" fill="black" stroke="black" stroke-width="0" />
+  <text x="539" y="771.12" text-anchor="middle" font-size="18" font-weight="400">[成功]</text>
+  <rect x="385.0" y="842" width="214.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="492" y="873.46" text-anchor="middle" font-size="19" font-weight="400">生成出库凭证</text>
+  <polyline points="492,892 492,936" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="487.107,925.043 496.893,925.043 492,936" fill="black" stroke="black" stroke-width="0" />
+  <rect x="385.0" y="936" width="214.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="492" y="967.46" text-anchor="middle" font-size="19" font-weight="400">通知相关方</text>
+  <polyline points="385,961 267,961" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="277.957,956.107 277.957,965.893 267,961" fill="black" stroke="black" stroke-width="0" />
+  <rect x="27.0" y="936" width="240.0" height="50" rx="12" stroke="black" fill="white" stroke-width="2" />
+  <text x="147" y="967.46" text-anchor="middle" font-size="19" font-weight="400">查看出库结果</text>
+  <polyline points="147,936 147,899" stroke="black" fill="none" stroke-width="2" />
+  <polygon points="151.893,909.957 142.107,909.957 147,899" fill="black" stroke="black" stroke-width="0" />
+  <ellipse cx="147.0" cy="883.0" rx="16.0" ry="16.0" fill="white" stroke="black" stroke-width="2" />
+  <ellipse cx="147.0" cy="883.0" rx="10.0" ry="10.0" fill="black" stroke="black" stroke-width="2" />
+</svg>

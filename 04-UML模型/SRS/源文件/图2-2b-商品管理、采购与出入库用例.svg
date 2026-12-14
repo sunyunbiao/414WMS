@@ -1,0 +1,107 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1040" viewBox="0 0 900 1040" stroke-linejoin="round" font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+  <title>图2-2b-商品管理、采购与出入库用例</title>
+  <rect width="900" height="1040" fill="white" />
+  <rect x="140" y="4" width="620" height="1032" rx="0" stroke="black" fill="white" stroke-width="2" />
+  <text x="450" y="40.48" text-anchor="middle" font-size="22" font-weight="700">仓库管理系统</text>
+  <ellipse cx="55.0" cy="268.0" rx="10.0" ry="10.0" fill="white" stroke="black" stroke-width="2" />
+  <polyline points="55,278 55,309" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="35,290 75,290" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="39,330 55,309 71,330" stroke="black" fill="none" stroke-width="2" />
+  <text x="55" y="357.46" text-anchor="middle" font-size="19" font-weight="400">商品管理员</text>
+  <polyline points="90,290 103,290 167,92" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="302.0" cy="92.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="302" y="98.46" text-anchor="middle" font-size="19" font-weight="400">UC14 商品查询</text>
+  <polyline points="90,290 103,290 167,172" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="302.0" cy="172.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="302" y="178.46" text-anchor="middle" font-size="19" font-weight="400">UC15 添加商品</text>
+  <polyline points="90,290 103,290 167,252" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="302.0" cy="252.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="302" y="258.46" text-anchor="middle" font-size="19" font-weight="400">UC16 修改商品</text>
+  <polyline points="90,290 103,290 167,332" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="302.0" cy="332.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="302" y="338.46" text-anchor="middle" font-size="19" font-weight="400">UC17 商品审核</text>
+  <polyline points="90,290 103,290 167,412" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="302.0" cy="412.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="302" y="418.46" text-anchor="middle" font-size="19" font-weight="400">UC31 商品分类管理</text>
+  <polyline points="90,290 103,290 167,492" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="302.0" cy="492.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="302" y="498.46" text-anchor="middle" font-size="19" font-weight="400">UC32 商品上下架</text>
+  <ellipse cx="55.0" cy="741.0" rx="10.0" ry="10.0" fill="white" stroke="black" stroke-width="2" />
+  <polyline points="55,751 55,782" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="35,763 75,763" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="39,803 55,782 71,803" stroke="black" fill="none" stroke-width="2" />
+  <text x="55" y="830.46" text-anchor="middle" font-size="19" font-weight="400">采购管理员</text>
+  <polyline points="90,763 103,763 167,632" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="302.0" cy="632.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="302" y="638.46" text-anchor="middle" font-size="19" font-weight="400">UC29 供应商管理</text>
+  <polyline points="90,763 103,763 167,725" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="302.0" cy="725.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="302" y="731.46" text-anchor="middle" font-size="19" font-weight="400">UC18 采购单查询</text>
+  <polyline points="90,763 103,763 167,818" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="302.0" cy="818.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="302" y="824.46" text-anchor="middle" font-size="19" font-weight="400">UC19 添加采购</text>
+  <polyline points="90,763 103,763 167,911" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="302.0" cy="911.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="302" y="917.46" text-anchor="middle" font-size="19" font-weight="400">UC20 采购单修改</text>
+  <ellipse cx="845.0" cy="178.0" rx="10.0" ry="10.0" fill="white" stroke="black" stroke-width="2" />
+  <polyline points="845,188 845,219" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="825,200 865,200" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="829,240 845,219 861,240" stroke="black" fill="none" stroke-width="2" />
+  <text x="845" y="267.46" text-anchor="middle" font-size="19" font-weight="400">系统管理员</text>
+  <polyline points="810,200 797,200 733,200" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="598.0" cy="200.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="598" y="206.46" text-anchor="middle" font-size="19" font-weight="400">UC27 审核采购单</text>
+  <ellipse cx="845.0" cy="391.0" rx="10.0" ry="10.0" fill="white" stroke="black" stroke-width="2" />
+  <polyline points="845,401 845,432" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="825,413 865,413" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="829,453 845,432 861,453" stroke="black" fill="none" stroke-width="2" />
+  <text x="845" y="480.46" text-anchor="middle" font-size="19" font-weight="400">入库管理员</text>
+  <polyline points="810,413 797,413 733,330" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="598.0" cy="330.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="598" y="336.46" text-anchor="middle" font-size="19" font-weight="400">UC21 查看入库单</text>
+  <polyline points="810,413 797,413 733,413" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="598.0" cy="413.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="598" y="419.46" text-anchor="middle" font-size="19" font-weight="400">UC22 保存入库单</text>
+  <polyline points="810,413 797,413 733,496" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="598.0" cy="496.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="598" y="502.46" text-anchor="middle" font-size="19" font-weight="400">UC23 确认入库</text>
+  <ellipse cx="845.0" cy="703.0" rx="10.0" ry="10.0" fill="white" stroke="black" stroke-width="2" />
+  <polyline points="845,713 845,744" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="825,725 865,725" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="829,765 845,744 861,765" stroke="black" fill="none" stroke-width="2" />
+  <text x="845" y="792.46" text-anchor="middle" font-size="19" font-weight="400">出库管理员</text>
+  <polyline points="810,725 797,725 733,632" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="598.0" cy="632.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="598" y="638.46" text-anchor="middle" font-size="19" font-weight="400">UC24 查看出库单</text>
+  <polyline points="810,725 797,725 733,725" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="598.0" cy="725.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="598" y="731.46" text-anchor="middle" font-size="19" font-weight="400">UC25 保存出库单</text>
+  <polyline points="810,725 797,725 733,818" stroke="black" fill="none" stroke-width="2" />
+  <ellipse cx="598.0" cy="818.0" rx="135.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="598" y="824.46" text-anchor="middle" font-size="19" font-weight="400">UC26 确认出库</text>
+  <ellipse cx="642.0" cy="92.0" rx="101.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="642" y="98.46" text-anchor="middle" font-size="19" font-weight="400">导出商品清单</text>
+  <polyline points="444,92 450,92" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="456,92 462,92" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="468,92 474,92" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="480,92 486,92" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="492,92 498,92" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="504,92 510,92" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="516,92 522,92" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="528,92 534,92" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="451,86 439,92 451,98" stroke="black" fill="none" stroke-width="2" />
+  <text x="489" y="78.78" text-anchor="middle" font-size="17" font-weight="400">«extend»</text>
+  <ellipse cx="598.0" cy="966.0" rx="130.0" ry="29.0" fill="white" stroke="black" stroke-width="2" />
+  <text x="598" y="972.46" text-anchor="middle" font-size="19" font-weight="400">校验可用库存</text>
+  <polyline points="598,850 598,856" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="598,862 598,868" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="598,874 598,880" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="598,886 598,892" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="598,898 598,904" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="598,910 598,916" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="598,922 598,928" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="598,934 598,940" stroke="black" fill="none" stroke-width="2" />
+  <polyline points="592,922 598,935 604,922" stroke="black" fill="none" stroke-width="2" />
+  <text x="649" y="897.12" text-anchor="middle" font-size="18" font-weight="400">«include»</text>
+</svg>
